@@ -4,6 +4,8 @@
 
 const openButton = document.getElementById("open-card");
 const toAvengersButton = document.getElementById("to-avengers");
+const pageThree = document.getElementById("page-three");
+const toMemesButton = document.getElementById("to-memes");
 const pageTwo = document.getElementById("page-two");
 
 
@@ -26,13 +28,20 @@ openButton.addEventListener("click", () => {
 
 toAvengersButton.addEventListener("click", () => {
 
-    /*
-        Page 3 isn't built yet.
+    pageThree.scrollIntoView({
+        behavior: "smooth"
+    });
 
-        We'll connect this button once
-        the Avengers section exists.
-    */
+});
 
-    console.log("Avengers section coming soon.");
 
+/* =================================
+   PAGE 3 → PAGE 4
+   ================================= */
+
+toMemesButton.addEventListener("click", () => {
+
+    console.log("Memes section coming soon.");
+
+});
 });
