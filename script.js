@@ -1,23 +1,38 @@
 /* ================================
-   PAGE 1 — INTERACTIONS
+   WEBSITE INTERACTIONS
    ================================ */
 
 const openButton = document.getElementById("open-card");
+const toAvengersButton = document.getElementById("to-avengers");
+const pageTwo = document.getElementById("page-two");
+
+
+/* =================================
+   PAGE 1 → PAGE 2
+   ================================= */
 
 openButton.addEventListener("click", () => {
 
-    /*
-        We'll connect this button to Page 2
-        once Page 2 is built.
+    pageTwo.scrollIntoView({
+        behavior: "smooth"
+    });
 
-        For now, give the button a little
-        visual confirmation.
+});
+
+
+/* =================================
+   PAGE 2 → PAGE 3
+   ================================= */
+
+toAvengersButton.addEventListener("click", () => {
+
+    /*
+        Page 3 isn't built yet.
+
+        We'll connect this button once
+        the Avengers section exists.
     */
 
-    openButton.classList.add("clicked");
-
-    setTimeout(() => {
-        openButton.classList.remove("clicked");
-    }, 300);
+    console.log("Avengers section coming soon.");
 
 });
