@@ -291,3 +291,285 @@ h1 span {
         margin-top: 40px;
     }
 }
+/* ================================
+   PAGE 2 — HEARTFELT WISH
+   ================================ */
+
+.page-two {
+    position: relative;
+
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 7vw;
+
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(155, 108, 190, 0.12),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #f4efe8 0%,
+            #eee6dc 100%
+        );
+
+    color: #211a24;
+}
+
+
+/* Main two-column layout */
+
+.page-two-inner {
+    width: 100%;
+    max-width: 1250px;
+
+    display: grid;
+    grid-template-columns: minmax(350px, 0.9fr) minmax(400px, 1fr);
+
+    gap: clamp(50px, 8vw, 120px);
+
+    align-items: center;
+}
+
+
+/* ================================
+   DRAWING
+   ================================ */
+
+.drawing-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    animation: page-two-reveal 1s ease both;
+}
+
+.drawing-frame {
+    position: relative;
+
+    width: min(100%, 520px);
+
+    padding: 16px;
+
+    background: #faf8f3;
+
+    box-shadow:
+        0 25px 60px rgba(48, 37, 51, 0.14);
+
+    transform: rotate(-1.2deg);
+
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease;
+}
+
+.drawing-frame:hover {
+    transform: rotate(0deg) translateY(-5px);
+
+    box-shadow:
+        0 30px 70px rgba(48, 37, 51, 0.2);
+}
+
+.drawing-frame img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+}
+
+.drawing-caption {
+    margin-top: 18px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 0.85rem;
+
+    font-style: italic;
+
+    color: rgba(33, 26, 36, 0.55);
+}
+
+
+/* ================================
+   LETTER
+   ================================ */
+
+.birthday-letter {
+    max-width: 600px;
+
+    animation: page-two-reveal 1s ease 0.15s both;
+}
+
+.letter-intro {
+    margin-bottom: 25px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.75rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.2em;
+
+    color: rgba(33, 26, 36, 0.5);
+}
+
+.birthday-letter h2 {
+    margin-bottom: 35px;
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+
+    font-weight: 400;
+
+    line-height: 0.98;
+
+    letter-spacing: -0.035em;
+}
+
+.letter-body {
+    font-size: 1.05rem;
+
+    line-height: 1.85;
+
+    color: rgba(33, 26, 36, 0.78);
+}
+
+.letter-body p {
+    margin-bottom: 22px;
+}
+
+.final-thought {
+    margin-top: 35px;
+
+    font-size: 1.15rem;
+
+    font-style: italic;
+
+    color: #5e3c70;
+}
+
+.transition-line {
+    margin-top: 45px;
+
+    margin-bottom: 0 !important;
+
+    font-size: 1.3rem;
+
+    font-weight: 600;
+
+    color: #211a24;
+}
+
+
+/* ================================
+   CONTINUE BUTTON
+   ================================ */
+
+.continue-button {
+    margin-top: 30px;
+
+    padding: 13px 22px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    border: 1px solid rgba(33, 26, 36, 0.25);
+    border-radius: 100px;
+
+    background: transparent;
+
+    color: #211a24;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.8rem;
+
+    letter-spacing: 0.08em;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.continue-button:hover {
+    background: #211a24;
+
+    color: #f7f1ff;
+
+    transform: translateY(-3px);
+}
+
+.continue-button .arrow {
+    transition: transform 0.3s ease;
+}
+
+.continue-button:hover .arrow {
+    transform: translateY(4px);
+}
+
+
+/* ================================
+   PAGE 2 ANIMATION
+   ================================ */
+
+@keyframes page-two-reveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ================================
+   MOBILE
+   ================================ */
+
+@media (max-width: 850px) {
+
+    .page-two {
+        padding: 80px 25px;
+    }
+
+    .page-two-inner {
+        grid-template-columns: 1fr;
+
+        gap: 60px;
+
+        max-width: 650px;
+    }
+
+    .drawing-container {
+        order: 1;
+    }
+
+    .birthday-letter {
+        order: 2;
+    }
+
+    .birthday-letter h2 {
+        font-size: clamp(2.5rem, 11vw, 4rem);
+    }
+
+    .letter-body {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+}
