@@ -927,3 +927,35 @@ h1 span {
     }
 
 }
+/* ================================
+   PAGE 2 — LAYOUT FIX
+   ================================ */
+
+.page-two {
+    min-height: 100svh;
+    height: auto;
+
+    align-items: flex-start;
+
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.page-two-inner {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+@media (max-width: 850px) {
+
+    .page-two {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .page-two-inner {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+}
