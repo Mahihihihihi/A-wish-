@@ -45,9 +45,15 @@ if (toAvengersButton && pageThree) {
    PAGE 3 → PAGE 4
    ================================= */
 
-toMemesButton.addEventListener("click", () => {
+if (toMemesButton && pageFour) {
 
-    console.log("Memes section coming soon.");
+    toMemesButton.addEventListener("click", () => {
 
-});
-});
+        pageFour.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    });
+
+}
