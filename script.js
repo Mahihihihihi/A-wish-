@@ -5,6 +5,7 @@
 const openButton = document.getElementById("open-card");
 const toAvengersButton = document.getElementById("to-avengers");
 const pageThree = document.getElementById("page-three");
+const pageFour = document.getElementById("page-four");
 const toMemesButton = document.getElementById("to-memes");
 const pageTwo = document.getElementById("page-two");
 
