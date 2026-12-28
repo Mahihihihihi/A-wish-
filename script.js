@@ -26,13 +26,18 @@ openButton.addEventListener("click", () => {
    PAGE 2 → PAGE 3
    ================================= */
 
-toAvengersButton.addEventListener("click", () => {
+if (toAvengersButton && pageThree) {
 
-    pageThree.scrollIntoView({
-        behavior: "smooth"
+    toAvengersButton.addEventListener("click", () => {
+
+        pageThree.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
     });
 
-});
+}
 
 
 /* =================================
