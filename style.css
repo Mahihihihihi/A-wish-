@@ -959,3 +959,320 @@ h1 span {
     }
 
 }
+ /* ================================
+    PAGE 4 — PARTING GIFT
+    ================================ */
+
+.page-four {
+    position: relative;
+
+    min-height: 100svh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 25px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            rgba(143, 93, 174, 0.14),
+            transparent 40%
+        ),
+        linear-gradient(
+            145deg,
+            #100b17 0%,
+            #18101f 50%,
+            #0b0810 100%
+        );
+
+    color: #f5f0f7;
+}
+
+
+/* ================================
+   BACKGROUND GLOW
+   ================================ */
+
+.parting-glow {
+    position: absolute;
+
+    width: 600px;
+    height: 600px;
+
+    border-radius: 50%;
+
+    background: rgba(145, 91, 183, 0.08);
+
+    filter: blur(110px);
+
+    pointer-events: none;
+}
+
+
+/* ================================
+   MESSAGE
+   ================================ */
+
+.parting-message {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    max-width: 760px;
+
+    text-align: center;
+
+    animation: parting-arrive 1.2s ease both;
+}
+
+
+.parting-intro {
+    margin-bottom: 20px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.7rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.25em;
+
+    color: rgba(245, 240, 247, 0.45);
+}
+
+
+.parting-message h2 {
+    margin-bottom: 50px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(2.8rem, 6vw, 5rem);
+
+    font-weight: 400;
+
+    line-height: 1;
+
+    letter-spacing: -0.04em;
+}
+
+
+/* ================================
+   BODY
+   ================================ */
+
+.parting-body {
+    max-width: 680px;
+
+    margin: 0 auto;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 1rem;
+
+    line-height: 1.85;
+
+    text-align: left;
+
+    color: rgba(245, 240, 247, 0.75);
+}
+
+
+.parting-body p {
+    margin-bottom: 24px;
+}
+
+
+.parting-body strong {
+    color: #d8b8eb;
+
+    font-weight: 400;
+}
+
+
+.parting-body em {
+    color: rgba(245, 240, 247, 0.5);
+}
+
+
+.thank-you {
+    margin-top: 35px;
+
+    font-size: 1.25rem;
+
+    font-style: italic;
+
+    color: #f5f0f7;
+}
+
+
+/* ================================
+   PLAYLIST
+   ================================ */
+
+.playlist-section {
+    margin-top: 65px;
+
+    padding-top: 35px;
+
+    border-top: 1px solid rgba(245, 240, 247, 0.12);
+}
+
+
+.playlist-label {
+    margin-bottom: 22px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.7rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.2em;
+
+    color: rgba(245, 240, 247, 0.4);
+}
+
+
+.spotify-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 16px 28px;
+
+    border: 1px solid rgba(245, 240, 247, 0.25);
+
+    border-radius: 100px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    color: #f5f0f7;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 0.8rem;
+
+    letter-spacing: 0.08em;
+
+    text-decoration: none;
+
+    backdrop-filter: blur(10px);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.spotify-button:hover {
+    transform: translateY(-4px);
+
+    background: rgba(255, 255, 255, 0.1);
+
+    border-color: rgba(245, 240, 247, 0.5);
+}
+
+
+.spotify-arrow {
+    font-size: 1rem;
+
+    transition: transform 0.3s ease;
+}
+
+
+.spotify-button:hover .spotify-arrow {
+    transform: translate(3px, -3px);
+}
+
+
+/* ================================
+   GOODBYE
+   ================================ */
+
+.goodbye {
+    margin-top: 75px;
+}
+
+
+.goodbye p {
+    margin-bottom: 8px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 1.5rem;
+
+    font-style: italic;
+
+    color: #f5f0f7;
+}
+
+
+.goodbye span {
+    font-family: Arial, sans-serif;
+
+    font-size: 0.65rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.2em;
+
+    color: rgba(245, 240, 247, 0.4);
+}
+
+
+/* ================================
+   ANIMATION
+   ================================ */
+
+@keyframes parting-arrive {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* ================================
+   MOBILE
+   ================================ */
+
+@media (max-width: 600px) {
+
+    .page-four {
+        padding: 80px 22px;
+    }
+
+    .parting-message h2 {
+        font-size: clamp(2.6rem, 13vw, 4rem);
+    }
+
+    .parting-body {
+        font-size: 0.98rem;
+        line-height: 1.8;
+    }
+
+    .playlist-section {
+        margin-top: 50px;
+    }
+
+    .goodbye {
+        margin-top: 60px;
+    }
+
+}
